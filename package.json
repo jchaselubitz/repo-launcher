@@ -1,0 +1,30 @@
+{
+ "scripts": {
+  "start:expo": "expo start",
+  "ios": "expo run:ios",
+  "new": "npx expo start -c",
+  "clean:ios": "npx expo prebuild -p ios --clean",
+  "build:ios": "npx expo run:ios --configuration Release",
+  "build:device": "npx expo run:ios --configuration Release --device",
+  "android": "expo run:android",
+  "web": "expo start --web",
+  "lint": "eslint . --ext .ts,.tsx",
+  "fix": "eslint . --ext .ts,.tsx --fix",
+  "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json}\"",
+  "format:check": "prettier --check \"**/*.{ts,tsx,js,jsx,json}\""
+},
+"devDependencies": {
+  "@babel/core": "^7.28.5",
+  "@types/react": "~19.1.0",
+  "@typescript-eslint/eslint-plugin": "^8.53.0",
+  "@typescript-eslint/parser": "^8.53.0",
+  "eslint": "^9.25.0",
+  "eslint-config-expo": "~10.0.0",
+  "eslint-plugin-prettier": "^5.5.5",
+  "eslint-plugin-react": "^7.37.5",
+  "eslint-plugin-react-hooks": "^7.0.1",
+  "eslint-plugin-simple-import-sort": "^12.1.1",
+  "prettier": "^3.7.4",
+  "typescript": "~5.9.2"
+}
+}
